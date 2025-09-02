@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 5 Assignment</title>
+</head>
+<body>
+    
+<script>
+// Number 1
+let num = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+let map = num.map(n => n * 2);
+console.log(map);
+
+// Number 2
+
+let studentScores = [45, 67, 89, 34, 90, 76, 54];
+let filter = studentScores.filter(studentScores => studentScores > 60);
+console.log(filter);
+
+// number 3
+let scores =  [45, 67, 89, 34, 90, 76, 54];
+let reduce = scores.reduce((scores, reduce) => scores + reduce, 0);
+console.log(reduce);
+
+// Number 4
+let fruits = ['apple', 'banana', 'mango', 'orange', 'pear'];
+const slice = fruits.slice(0,3);
+console.log(slice);
+
+// Number 5
+let fruitsArr = ['apple', 'banana', 'mango', 'orange', 'pear'];
+const index = fruitsArr.indexOf('mango');
+fruits.splice(index, 1, 'grapes')
+
+console.log(fruits)
+
+// Number 6
+
+let highestScore =  [45, 67, 89, 34, 90, 76, 54];
+let sort = highestScore.find(h => h > 80)
+console.log(sort)
+
+// Number 7
+
+const uFruits = ['apple', 'banana', 'mango', 'orange', 'pear'];
+let fruitUpp = uFruits.forEach(uFruits =>{
+    console.log(uFruits.toUpperCase())
+});
+
+// Number 8
+
+let nameArr = ['John', 'Jane', 'Mark', 'Mary']
+
+let includes = nameArr.includes('Mark')
+console.log(includes)
+
+// Number 9
+const numbers =  [45, 67, 89, 34, 90, 76, 54];
+let rearrangeOrderly = numbers.sort((a, b) => a - b);
+
+console.log(rearrangeOrderly)
+
+// Number 10
+
+let originalColor = ['Red', 'Blue']
+let replaceColor = ['Green', 'Yellow']
+
+const combine = originalColor.concat(replaceColor)
+console.log(combine)
+
+
+</script>
+
+</body>
+</html>
